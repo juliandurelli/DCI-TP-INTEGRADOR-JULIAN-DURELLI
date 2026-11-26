@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "tp_rele")(type "KiCad")(uri "${KIPRJMOD}/librerias/tp_rele.kicad_sym")(options "")(descr "Simbolos propios del TP"))
+)

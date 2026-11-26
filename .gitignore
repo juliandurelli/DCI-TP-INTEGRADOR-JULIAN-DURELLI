@@ -1,0 +1,25 @@
+# Archivos temporales y de respaldo de KiCad
+*.lck
+*.kicad_prl
+*-backups/
+_restore_backup_*/
+_autosave-*
+\#auto_saved_files\#
+fp-info-cache
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-rescue.*
+.history/
+
+# Cache de librerías (si se generan)
+*.sch-bak
+
+# Puente de scripting usado durante el desarrollo
+claude_bridge/
+claude_bridge.py
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+desktop.ini
