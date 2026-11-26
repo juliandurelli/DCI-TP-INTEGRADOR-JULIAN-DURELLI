@@ -1,17 +1,20 @@
 ## Trabajo práctico INTEGRADOR de la asignatura DCI ##
 Este repositorio contiene el trabajo práctico final para la asignatura de Diseño de Circuitos Impresos de la carrera de posgrado de FIUBA.
 
-* Autor: XXXXCOMPLETARXXXX
-* Título corto del trabajo:  XXXXCOMPLETARXXXX
-* Descripción:  XXXXCOMPLETARXXXX (Debe aclarar la función y el objetivo del cto.)
+* Autor: Julian Ezequiel Durelli
+* Título corto del trabajo:  4x Relay board controlled by I2C
+* Descripción:  archivos Schematic y PCB para Kicad en el cual se presenta un circuito de 4 reles controlados mediante I2C, la placa pcb es de 2 capas con reglas de fabricacion simples
 * Cursada: OCT-NOV-DIC 2026
 
 
 ## Licencia de este trabajo ##
-XXXMENCIONAR ACÁ LA LICENCIAXXX (Editar este párrafo) 
-Y además colcar el archivo de texto de la misma en el directorio raíz.
-Para este TP se pide que la licencia sea de hardware abierto.
-Ver la sección "What license should I use?": https://www.oshwa.org/faq/
+Copyright © 2026 Julian Durelli.
+
+Quien use, copie o modifique este diseño debe dar crédito a Julian Durelli como autor
+de esta réplica, indicar si realizó cambios y mantener la licencia CC BY-SA 4.0.
+
+Este trabajo es una réplica del diseño original Grove - 4-Channel SPDT Relay de Seeed Studio
+(https://wiki.seeedstudio.com/Grove-4-Channel_SPDT_Relay/), cuya autoría original corresponde a Seeed Studio.
 
 ## Estructura del TP INTEGRADOR ##
 
